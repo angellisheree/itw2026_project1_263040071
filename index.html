@@ -10,6 +10,16 @@
 
     <!--HEADER-->
     <header>
+    <a href="#home" class="logo">Angella</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -25,14 +35,28 @@
     <main>
         <!--HERO SECTION-->
         <section id="home">
-            <h1>Angella Kusuma Wardani</h1>
-            <p>TAGLINE.</p>
+
+          <div class="hero-content">  
+            <p>HELLO, I'M</p>
+                <div class="hero-title-row">
+                   <h1>Angella Kusuma Wardani</h1>
+
+                     <div class="hero-letter">
+                         A
+                     </div>
+                </div>
+
+                <h2>Curious Mind, Creative Code.</h2>
+
+                 <p>Informatics Engineering Student</p>
+                </div>
         </section>
 
         <!--ABOUT SECTION-->
         <section id="about">
             <h2>About Me</h2>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsum ipsa repudiandae minus provident maxime similique harum inventore reprehenderit sed laudantium officia iusto, sapiente impedit? Accusamus suscipit error inventore velit quam magni sunt sit odio nihil facere, officia unde nisi eveniet veniam id? Deserunt iure, quis maiores aperiam repellendus, ad reiciendis, asperiores maxime libero sint molestias explicabo omnis id autem minus quam? Quam iusto facilis hic reiciendis. Laudantium reprehenderit totam aperiam illum hic perspiciatis a assumenda animi soluta ad ex ut minus libero, aspernatur quia neque, consectetur, sit delectus consequatur? Quo, blanditiis commodi vero magnam illum quasi temporibus earum. Consequuntur excepturi cum porro officia, architecto ipsa ipsum est sint dignissimos voluptatem impedit quod natus quae odio deleniti minima qui. Id labore vero amet hic non! Rem vitae veritatis numquam molestias nulla deleniti eveniet. Nemo aperiam dignissimos commodi quia maxime quasi, iste, unde, quaerat vero minus non animi? Sed rem suscipit rerum?</p>
+            <p>I am an Informatics Engineering student at Universitas Pasundan with an interest in technology and creative digital development. I enjoy exploring programming, artificial intelligence, and digital design while continuously learning new things.</p>
+            <p>For me, technology is not only about writing code, but also about turning ideas into something useful and meaningful. I am excited to keep developing my skills, gaining new experiences, and creating projects along the way.</p>
         </section>
 
         <!--SKILLS SECTION-->
@@ -73,14 +97,14 @@
             <article class="project-card">
                 <h3>WPU StreamFest 2026</h3>
 
-                <figure>
-                    <img src="img/#" alt="WPU StreamFest 2026">
+                <figure class="project-thumb">
+                    <img src="img/WPU StreamFest.png" alt="WPU StreamFest 2026">
                 </figure>
 
                 <p>Website festival musik dengan konsep Neon Nights yang menampilkan informasi acara, lineup musisi,
                 dan berbagai panggung festival.</p>
                 
-               <a href="LINK_GITHUB_STREAMFEST#">
+               <a href="https://angellisheree.github.io/itw2026_263040071/wpubelajarweb/07-studi-kasus1/index.html" class="btn-link">
                 View Repository </a>
 
             </article>
@@ -89,14 +113,14 @@
             <article class="project-card">
                 <h3>Website Profil Musisi</h3>
 
-                <figure>
-                    <img src="img/#" alt="Website Profil Musisi">
+                <figure class="project-thumb">
+                    <img src="img/Profil Musisi.png" alt="Website Profil Musisi">
                 </figure>
 
-                <p>Description of Project 2.</p>
+                <p>Halaman profil musisi bertema pastel yang menampilkan informasi latar belakang band, genre musik, dan identitas visual.</p>
 
-                <a href="LINK_CANVA_COLLECTION">
-                    View Designs
+                <a href="https://angellisheree.github.io/itw2026_263040071/wpubelajarweb/12-studi-kasus-2/index.html" class="btn-link">
+                    View Repository
                 </a>
             </article>
 
@@ -105,12 +129,12 @@
             <article class="project-card">
                 <h3>Canva Design Collection</h3>
 
-                <p>Description of Project 3.</p>
+                <p>Sebuah koleksi desain yang dibuat menggunakan Canva, menampilkan berbagai elemen visual untuk keperluan kreatif.</p>
 
                 <div class="project-gallery">
-                    <img src="img/#" alt="Design 1">
-                    <img src="img/#" alt="Design 2">    
-                    <img src="img/#" alt="Design 3">
+                    <img src="img/ProjectCanva1.jpeg" alt="Design 1">
+                    <img src="img/ProjectCanva2.PNG" alt="Design 2">    
+                    <img src="img/ProjectCanva3.jpeg" alt="Design 3">
 
                 </div>
             </article>
@@ -125,25 +149,28 @@
             <p>  Interested in connecting or collaborating?</p>
             <p>Feel free to reach out to me through the contacts below.</p>
 
-            <ul>
-                <li>
-                    <a href="mailto:angella@gmail.com">
-                        Email Me
-                    </a>
-                </li>
+            <div class="contact-row">
+            <a href="https://www.instagram.com/angellisheree?jplx=enJjc3p3MWhoMm81&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-item">
+            Instagram
+            </a>
 
-                <li>
-                    <a href="https://github.com/#" target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-                </li>
+        <details class="contact-email-box">
+            <summary class="contact-item">Email Me</summary>
 
-                <li>
-                    <a href="https://instagram.com/#" target="_blank" rel="noopener noreferrer">
-                        Instagram
-                    </a>
-                </li>
-            </ul>
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                    <label for="sender-name">Nama</label>
+                    <input id="sender-name" type="text" name="name" placeholder="Nama kamu" required>
+
+                    <label for="sender-email">Email Kamu</label>
+                    <input id="sender-email" type="email" name="email" placeholder="nama@email.com" required>
+
+                    <label for="sender-message">Pesan</label>
+                    <textarea id="sender-message" name="message" rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+
+                    <button type="submit" class="contact-submit">Kirim Email</button>
+                </form>
+            </details>
+            </div>
 
         </section>
     </main>
