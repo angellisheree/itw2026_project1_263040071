@@ -17,6 +17,116 @@
         background-color: #ffffff;
     color: #514644;
     overflow-x: hidden;
+
+    /* BUBBLE PERTAMA */
+body::before {
+    content: "";
+    position: fixed;
+
+    width: 180px;
+    height: 180px;
+
+    top: 100px;
+    right: 8%;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffffff 0%,
+        #fce8f3 15%,
+        #eebbd5 45%,
+        #d994b9 75%,
+        #f7d9e9 100%
+    );
+
+    box-shadow:
+        inset -12px -15px 25px rgba(160, 80, 120, 0.15),
+        inset 8px 8px 20px rgba(255, 255, 255, 0.8),
+        0 10px 30px rgba(180, 100, 140, 0.15);
+
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* BUBBLE KEDUA */
+body::after {
+    content: "";
+    position: fixed;
+
+    width: 120px;
+    height: 120px;
+
+    bottom: 100px;
+    left: 5%;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffffff 0%,
+        #fce8f3 20%,
+        #e9b4d0 50%,
+        #d98bb4 80%,
+        #f8ddeb 100%
+    );
+
+    box-shadow:
+        inset -10px -12px 20px rgba(160, 80, 120, 0.15),
+        inset 7px 7px 15px rgba(255, 255, 255, 0.8),
+        0 8px 25px rgba(180, 100, 140, 0.15);
+
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* DEKORASI BUBBLE TAMBAHAN */
+
+.bubble {
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        white,
+        #fce8f3 25%,
+        #e9b4d0 65%,
+        #d994b9
+    );
+
+    box-shadow:
+        inset -8px -10px 15px rgba(160, 80, 120, 0.15),
+        inset 5px 5px 12px rgba(255, 255, 255, 0.8),
+        0 5px 20px rgba(180, 100, 140, 0.15);
+
+    opacity: 0.75;
+}
+
+.bubble-one {
+    width: 65px;
+    height: 65px;
+    top: 220px;
+    right: 20%;
+}
+
+.bubble-two {
+    width: 90px;
+    height: 90px;
+    top: 550px;
+    left: 12%;
+}
+
+.bubble-three {
+    width: 45px;
+    height: 45px;
+    bottom: 120px;
+    right: 15%;
+}
+
 }
 
 h1 {
