@@ -684,7 +684,7 @@ footer p {
 
 
 
-/* === RESPONSIVE HP (TEMPEL DI BAGIAN PALING BAWAH) === */
+/* === RESPONSIVE HP === */
 @media screen and (max-width: 768px) {
     header {
         width: calc(100% - 24px);
